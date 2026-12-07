@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1760 896" font-family="Fira Sans, Arial, sans-serif">
+<rect width="1760" height="896" fill="#ffffff"/>
+<text x="80" y="80" fill="#8aa0b8" font-size="14" font-weight="700" letter-spacing="4">FOR SAP SECURITY CONSULTANTS</text>
+<text x="80" y="142" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="48" font-weight="600">Every step of your security build, solved.</text>
+<text x="80" y="180" fill="#3e5266" font-size="19">Wherever a build slows you down, AccessCraft gives you the tool to clear it &#8212; on your own machine, no system access.</text>
+<text x="80" y="228" fill="#102a43" font-size="13.5" font-weight="700" letter-spacing="2">1 — THE CHALLENGE YOU HIT AT EACH STEP</text>
+<line x1="168.0" y1="288" x2="1592.0" y2="288" stroke="#e6ecf3" stroke-width="2"/>
+<text x="168.0" y="266.0" text-anchor="middle" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="27" font-weight="600">01</text>
+<circle cx="168.0" cy="288" r="4.5" fill="#102a43"/>
+<text x="168.0" y="316.0" text-anchor="middle" fill="#8aa0b8" font-size="11" font-weight="700" letter-spacing="0.5">PROJECT START</text>
+<text x="168.0" y="340.0" text-anchor="middle" fill="#102a43" font-size="15">A blank-page design.</text>
+<text x="405.3" y="266.0" text-anchor="middle" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="27" font-weight="600">02</text>
+<circle cx="405.3" cy="288" r="4.5" fill="#102a43"/>
+<text x="405.3" y="316.0" text-anchor="middle" fill="#8aa0b8" font-size="11" font-weight="700" letter-spacing="0.5">INITIAL SETUP</text>
+<text x="405.3" y="340.0" text-anchor="middle" fill="#102a43" font-size="15">Roles built from nothing.</text>
+<text x="642.7" y="266.0" text-anchor="middle" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="27" font-weight="600">03</text>
+<circle cx="642.7" cy="288" r="4.5" fill="#102a43"/>
+<text x="642.7" y="316.0" text-anchor="middle" fill="#8aa0b8" font-size="11" font-weight="700" letter-spacing="0.5">REQUIREMENTS</text>
+<text x="642.7" y="340.0" text-anchor="middle" fill="#102a43" font-size="15">Vague functional asks.</text>
+<text x="880.0" y="266.0" text-anchor="middle" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="27" font-weight="600">04</text>
+<circle cx="880.0" cy="288" r="4.5" fill="#102a43"/>
+<text x="880.0" y="316.0" text-anchor="middle" fill="#8aa0b8" font-size="11" font-weight="700" letter-spacing="0.5">BUILD MASTER ROLES</text>
+<text x="880.0" y="340.0" text-anchor="middle" fill="#102a43" font-size="15">Hand-built, t-code by t-code.</text>
+<text x="1117.3" y="266.0" text-anchor="middle" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="27" font-weight="600">05</text>
+<circle cx="1117.3" cy="288" r="4.5" fill="#102a43"/>
+<text x="1117.3" y="316.0" text-anchor="middle" fill="#8aa0b8" font-size="11" font-weight="700" letter-spacing="0.5">DERIVED ROLES</text>
+<text x="1117.3" y="340.0" text-anchor="middle" fill="#102a43" font-size="15">Org values, one by one.</text>
+<text x="1354.7" y="266.0" text-anchor="middle" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="27" font-weight="600">06</text>
+<circle cx="1354.7" cy="288" r="4.5" fill="#102a43"/>
+<text x="1354.7" y="316.0" text-anchor="middle" fill="#8aa0b8" font-size="11" font-weight="700" letter-spacing="0.5">COMPOSITE ROLES</text>
+<text x="1354.7" y="340.0" text-anchor="middle" fill="#102a43" font-size="15">Composites and FUE to track.</text>
+<text x="1592.0" y="266.0" text-anchor="middle" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="27" font-weight="600">07</text>
+<circle cx="1592.0" cy="288" r="4.5" fill="#102a43"/>
+<text x="1592.0" y="316.0" text-anchor="middle" fill="#8aa0b8" font-size="11" font-weight="700" letter-spacing="0.5">PRODUCTION &amp; USERS</text>
+<text x="1592.0" y="340.0" text-anchor="middle" fill="#102a43" font-size="15">Mass users at go-live.</text>
+<rect x="80" y="430" width="1600" height="158" rx="10" fill="#edf1f8"/>
+<line x1="168.0" y1="365.0" x2="168.0" y2="422.0" stroke="#1e56a8" stroke-width="2"/>
+<path d="M 168.0 430.0 L 162.0 421.0 L 174.0 421.0 Z" fill="#1e56a8"/>
+<line x1="405.3" y1="365.0" x2="405.3" y2="422.0" stroke="#1e56a8" stroke-width="2"/>
+<path d="M 405.3 430.0 L 399.3 421.0 L 411.3 421.0 Z" fill="#1e56a8"/>
+<line x1="642.7" y1="365.0" x2="642.7" y2="422.0" stroke="#1e56a8" stroke-width="2"/>
+<path d="M 642.7 430.0 L 636.7 421.0 L 648.7 421.0 Z" fill="#1e56a8"/>
+<line x1="880.0" y1="365.0" x2="880.0" y2="422.0" stroke="#1e56a8" stroke-width="2"/>
+<path d="M 880.0 430.0 L 874.0 421.0 L 886.0 421.0 Z" fill="#1e56a8"/>
+<line x1="1117.3" y1="365.0" x2="1117.3" y2="422.0" stroke="#1e56a8" stroke-width="2"/>
+<path d="M 1117.3 430.0 L 1111.3 421.0 L 1123.3 421.0 Z" fill="#1e56a8"/>
+<line x1="1354.7" y1="365.0" x2="1354.7" y2="422.0" stroke="#1e56a8" stroke-width="2"/>
+<path d="M 1354.7 430.0 L 1348.7 421.0 L 1360.7 421.0 Z" fill="#1e56a8"/>
+<line x1="1592.0" y1="365.0" x2="1592.0" y2="422.0" stroke="#1e56a8" stroke-width="2"/>
+<path d="M 1592.0 430.0 L 1586.0 421.0 L 1598.0 421.0 Z" fill="#1e56a8"/>
+<text x="80" y="464.0" fill="#1e56a8" font-size="14" font-weight="700" letter-spacing="1.5">2 — ACCESSCRAFT GIVES YOU THE TOOL TO OVERCOME IT</text>
+<circle cx="168.0" cy="494.0" r="9" fill="#1e56a8"/>
+<path d="M 163.5 494.0 l 3 3.5 l 6 -7.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.0" y="524.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">Design Doc Templates</text>
+<circle cx="405.3" cy="494.0" r="9" fill="#1e56a8"/>
+<path d="M 400.8 494.0 l 3 3.5 l 6 -7.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="405.3" y="524.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">Ready-to-upload IT roles</text>
+<circle cx="642.7" cy="494.0" r="9" fill="#1e56a8"/>
+<path d="M 638.2 494.0 l 3 3.5 l 6 -7.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="642.7" y="524.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">Functional Input Doc</text>
+<circle cx="880.0" cy="494.0" r="9" fill="#1e56a8"/>
+<path d="M 875.5 494.0 l 3 3.5 l 6 -7.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="880.0" y="524.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">SoD-free roles</text>
+<text x="880.0" y="542.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">Fiori catalogs</text>
+<text x="880.0" y="560.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">FUE Analysis tool</text>
+<circle cx="1117.3" cy="494.0" r="9" fill="#1e56a8"/>
+<path d="M 1112.8 494.0 l 3 3.5 l 6 -7.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1117.3" y="524.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">GUI Script — roles</text>
+<circle cx="1354.7" cy="494.0" r="9" fill="#1e56a8"/>
+<path d="M 1350.2 494.0 l 3 3.5 l 6 -7.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1354.7" y="524.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">GUI Script — roles</text>
+<circle cx="1592.0" cy="494.0" r="9" fill="#1e56a8"/>
+<path d="M 1587.5 494.0 l 3 3.5 l 6 -7.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1592.0" y="524.0" text-anchor="middle" fill="#1e56a8" font-size="13.5" font-weight="600">GUI Script — users</text>
+<text x="80" y="628.0" fill="#102a43" font-size="13.5" font-weight="700" letter-spacing="2">3 — PLUS A STANDALONE SoD ANALYZER</text>
+<rect x="80.0" y="642" width="1600.0" height="224" rx="4" fill="#ffffff" stroke="#e6ecf3" stroke-width="1.5"/>
+<rect x="80.0" y="642" width="1600.0" height="5" fill="#0e7490"/>
+<text x="116.0" y="682" fill="#0e7490" font-size="12.5" font-weight="700" letter-spacing="1.5">RUNS ON YOUR DESKTOP · NO SYSTEM ACCESS</text>
+<text x="116.0" y="722" fill="#102a43" font-family="Spectral, Georgia, serif" font-size="30" font-weight="600">SoD Analyzer</text>
+<text x="116.0" y="754.0" fill="#3e5266" font-size="15.5">Powerful segregation-of-duties analysis with nothing to install on the server.</text>
+<text x="116.0" y="777.0" fill="#3e5266" font-size="15.5">Offline, on any consultant's laptop — catch every conflict before the auditor does.</text>
+<text x="116.0" y="846" fill="#0e7490" font-size="14" font-weight="700">Your standalone SoD safety net.</text>
+</svg>
