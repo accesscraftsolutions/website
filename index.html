@@ -19,7 +19,29 @@
     <a class="brand" href="index.html"><img src="img/logo.png" alt="AccessCraft Solutions" width="90" height="90"></a>
     <nav>
       <a class="here" href="index.html">About us</a>
-      <a href="products.html">Products</a>
+      <div class="menu">
+        <a href="products.html" aria-haspopup="true" aria-expanded="false">Products <span class="caret" aria-hidden="true">&#9662;</span></a>
+        <!-- products-menu -->
+        <div class="drop">
+          <div>
+            <a class="group" href="sod-solution.html">SoD solution</a>
+            <a href="sod-solution.html#sod-browser">SoD Analyzer and Remediator: browser edition</a>
+            <a href="sod-solution.html#sod-desktop">SoD Analyzer and Remediator: desktop edition</a>
+          </div>
+          <div>
+            <a class="group" href="role-design.html">S/4HANA role design</a>
+            <a href="role-design.html#fiori-roles">S/4HANA Fiori business roles</a>
+            <a href="role-design.html#it-roles">Project and IT team roles</a>
+          </div>
+          <div>
+            <a class="group" href="accelerators.html">Free accelerators</a>
+            <a href="accelerators.html#design-docs">Role and authorization design documents</a>
+            <a href="accelerators.html#gui-scripts">SAP GUI scripts for users and roles</a>
+            <a href="accelerators.html#fue-calculator">FUE licence calculator</a>
+          </div>
+        </div>
+        <!-- /products-menu -->
+      </div>
       <a href="contact.html">Contact</a>
     </nav>
   </div>
@@ -49,9 +71,9 @@
     <h2>What we sell</h2>
     <p class="lead">For SAP security consultants, GRC teams and IT auditors.</p>
     <div class="three" style="margin-top:0">
-      <a class="tile" href="products.html#software"><b>Software</b><span>The SoD Analyzer and Remediator: conflict analysis including Fiori, and guided remediation. The browser edition needs no installation. Licensed per user, with a free demo.</span></a>
-      <a class="tile" href="products.html#roles"><b>Ready-made roles</b><span>PFCG role packages for S/4HANA, ready to upload and adjust.</span></a>
-      <a class="tile" href="products.html#documents"><b>Documents &amp; Excel tools</b><span>Design documents, GUI scripts and an FUE licence calculator. Free to download.</span></a>
+      <a class="tile" href="sod-solution.html"><b>SoD solution</b><span>The SoD Analyzer and Remediator: conflict analysis including Fiori, and guided remediation. The browser edition needs no installation. Licensed per user, with a free demo.</span></a>
+      <a class="tile" href="role-design.html"><b>S/4HANA role design</b><span>PFCG role packages for S/4HANA, ready to upload and adjust.</span></a>
+      <a class="tile" href="accelerators.html"><b>Free accelerators</b><span>Design documents, GUI scripts and an FUE licence calculator. Free to download.</span></a>
     </div>
   </div>
 </section>
@@ -92,6 +114,8 @@
     <p>© 2026, AccessCraft Solutions</p>
   </div>
 </footer>
+
+<script src="site.js" defer></script>
 
 </body>
 </html>

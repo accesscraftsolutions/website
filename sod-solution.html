@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoD solution | AccessCraft Solutions</title>
+<meta name="description" content="The AccessCraft SoD Analyzer and Remediator, browser and desktop edition: SoD analysis including Fiori and guided remediation, licensed per user, with a free demo.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announce">Welcome to S4 HANA Access Vault</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="AccessCraft Solutions" width="90" height="90"></a>
+    <nav>
+      <a href="index.html">About us</a>
+      <div class="menu">
+        <a class="here" href="products.html" aria-haspopup="true" aria-expanded="false">Products <span class="caret" aria-hidden="true">&#9662;</span></a>
+        <!-- products-menu -->
+        <div class="drop">
+          <div>
+            <a class="group" href="sod-solution.html">SoD solution</a>
+            <a href="sod-solution.html#sod-browser">SoD Analyzer and Remediator: browser edition</a>
+            <a href="sod-solution.html#sod-desktop">SoD Analyzer and Remediator: desktop edition</a>
+          </div>
+          <div>
+            <a class="group" href="role-design.html">S/4HANA role design</a>
+            <a href="role-design.html#fiori-roles">S/4HANA Fiori business roles</a>
+            <a href="role-design.html#it-roles">Project and IT team roles</a>
+          </div>
+          <div>
+            <a class="group" href="accelerators.html">Free accelerators</a>
+            <a href="accelerators.html#design-docs">Role and authorization design documents</a>
+            <a href="accelerators.html#gui-scripts">SAP GUI scripts for users and roles</a>
+            <a href="accelerators.html#fue-calculator">FUE licence calculator</a>
+          </div>
+        </div>
+        <!-- /products-menu -->
+      </div>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero small">
+  <div class="wrap">
+    <h1>SoD solution</h1>
+    <p>Prices are in US dollars. You pay online and receive the program and its licence key by email. Try the free demo first: it shows every screen on an example company.</p>
+  </div>
+</div>
+
+<section id="sod-solution">
+  <div class="wrap">
+    <p class="lead">The SoD Analyzer and Remediator in two editions. Both run on your own computer. Your SAP data stays with you: you load table exports, and nothing is sent to a server. A licence is for one user.</p>
+    <p class="lead"><b>About the system sizes:</b> the user numbers below are for a regular production system with normal role assignments. They do not apply to a system where users hold hundreds of roles that conflict with each other, so that every combination produces a conflict: such a system needs far more memory and reaches the limit with fewer users.</p>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+
+      <div id="sod-browser" class="card feature">
+        <div class="kind">Software · licence per user</div>
+        <h3>AccessCraft SoD Analyzer and Remediator: browser edition <span class="tag">No installation</span><span class="tag">Free demo</span></h3>
+        <div class="callout"><b>No installation.</b>Unzip the folder and open it in Chrome or Edge. No setup program, no administrator rights, no request to your IT department.</div>
+        <p>Segregation-of-duties and critical-access analysis for SAP, with guided remediation.</p>
+        <ul>
+          <li><b>System size:</b> up to 8,000 users in one analysis, for a regular production system with normal role assignments</li>
+          <li>Made for company laptops where you cannot install software</li>
+          <li>Reads standard table exports (AGR_1251, AGR_USERS, USR02 and others)</li>
+          <li>User and role analysis at action and permission level</li>
+          <li><b>Fiori analysis:</b> finds conflicts that come through Fiori apps and OData services, not only through transactions, and names the app and catalog in the report</li>
+          <li><b>Ruleset included, enriched with Fiori:</b> risks cover Fiori apps and services alongside classic transactions; edit it or load your own</li>
+          <li><b>Joule ruleset included:</b> a separate check for SAP Joule (AI agents) on S/4HANA Cloud Private Edition shows who could carry out which Joule capability, through which roles, and who would hold a conflict through Joule</li>
+          <li>What-if simulation, mitigating controls, FUE licence classification of users</li>
+        </ul>
+        <p><b>Remediation, the main value:</b> the analyzer does not stop at a list of conflicts. It shows which roles cause most of them and leads you through the clean-up step by step:</p>
+        <ul>
+          <li>Single roles, then composite roles, then the remaining users</li>
+          <li>For each role, which side of the risk to remove and what that resolves</li>
+          <li>A projection of the result before anything is changed in SAP</li>
+          <li><b>A working Excel at the end:</b> every decision you took, the role changes for PFCG and the user changes for SU01, ready to hand to the team that carries them out</li>
+        </ul>
+        <p><b>Free demo:</b> every screen on an example company of 200 users. In the demo, click "Get a licence" to see your Reference ID, then buy here; the full edition and your key arrive by email.</p>
+        <div class="foot wide">
+          <div class="price">$499<small>one user, one-time</small></div>
+          <a class="btn line" href="https://github.com/accesscraftsolutions/accesscraft-sod-releases/releases" target="_blank" rel="noopener">Download demo</a>
+          <a class="btn primary" data-buy="sod" href="contact.html">Buy licence</a>
+        </div>
+      </div>
+
+      <div id="sod-desktop" class="card">
+        <div class="kind">Software · licence per user</div>
+        <h3>AccessCraft SoD Analyzer and Remediator: desktop edition</h3>
+        <p>The same analysis as a Windows program, for the largest systems and for a direct connection to SAP.</p>
+        <ul>
+          <li><b>System size:</b> 25,000 users and more in one analysis, for a regular production system with normal role assignments</li>
+          <li>Installed on Windows (installer or portable program)</li>
+          <li>Everything in the browser edition</li>
+          <li>Reads the tables straight from SAP over a connection, as well as from files</li>
+          <li>Sign-in with users and roles, for a team sharing one computer</li>
+        </ul>
+        <p><b>How it is delivered:</b> after payment you receive the installer by email. The program shows its Machine ID; you enter it on the page linked in that email and your key is sent at once.</p>
+        <div class="foot wide">
+          <div class="price">$499<small>one user, one-time</small></div>
+          <a class="btn line" href="https://github.com/accesscraftsolutions/accesscraft-sod-releases/releases" target="_blank" rel="noopener">Try the browser demo</a>
+          <a class="btn primary" data-buy="sod-desktop" href="contact.html">Buy licence</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <h2>How the SoD Analyzer and Remediator licence works</h2>
+    <div class="steps">
+      <div><b>Download the free demo</b><span>Open it in Chrome or Edge. It shows every screen on an example company.</span></div>
+      <div><b>Buy a licence</b><span>Browser or desktop edition. One licence is for one user on one computer.</span></div>
+      <div><b>Receive the full edition and your key</b><span>Both arrive by email after payment.</span></div>
+      <div><b>Load your own SAP data</b><span>Paste the key once, then upload your table exports.</span></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html">About us</a><a href="policies.html#privacy">Privacy Policy</a><a href="policies.html#terms">Terms and Conditions</a><a href="policies.html#refund">Refund Policy</a><a href="policies.html#delivery">Delivery Policy</a><a href="contact.html">Contact us</a>
+    <p>SAP® is a registered trademark of SAP SE. We are an independent provider and not affiliated with SAP SE.</p>
+    <p>© 2026, AccessCraft Solutions</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

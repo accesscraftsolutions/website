@@ -38,3 +38,25 @@
     if (btn) { e.preventDefault(); open(btn); }
   });
 })();
+
+// Products drop-down: on a touch screen the first tap on "Products" opens the list, the second follows the link.
+// Choosing an item closes it (also while the mouse is still over it); a click elsewhere or Escape closes it.
+(function () {
+  var menus = document.querySelectorAll('nav .menu');
+  function shut(m) { m.classList.remove('open'); m.firstElementChild.setAttribute('aria-expanded', 'false'); }
+  Array.prototype.forEach.call(menus, function (m) {
+    var t = m.firstElementChild;
+    t.addEventListener('click', function (e) {
+      if (window.matchMedia('(hover: none)').matches && !m.classList.contains('open')) { e.preventDefault(); m.classList.add('open'); t.setAttribute('aria-expanded', 'true'); }
+    });
+    m.addEventListener('mouseleave', function () { m.classList.remove('shut'); });
+    Array.prototype.forEach.call(m.querySelectorAll('.drop a'), function (a) {
+      a.addEventListener('click', function () { shut(m); m.classList.add('shut'); a.blur(); });
+    });
+  });
+  document.addEventListener('click', function (e) { Array.prototype.forEach.call(menus, function (m) { if (!m.contains(e.target)) shut(m); }); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    Array.prototype.forEach.call(menus, function (m) { shut(m); if (m.contains(document.activeElement)) document.activeElement.blur(); });
+  });
+})();

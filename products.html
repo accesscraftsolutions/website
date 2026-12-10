@@ -19,7 +19,29 @@
     <a class="brand" href="index.html"><img src="img/logo.png" alt="AccessCraft Solutions" width="90" height="90"></a>
     <nav>
       <a href="index.html">About us</a>
-      <a class="here" href="products.html">Products</a>
+      <div class="menu">
+        <a class="here" href="products.html" aria-haspopup="true" aria-expanded="false">Products <span class="caret" aria-hidden="true">&#9662;</span></a>
+        <!-- products-menu -->
+        <div class="drop">
+          <div>
+            <a class="group" href="sod-solution.html">SoD solution</a>
+            <a href="sod-solution.html#sod-browser">SoD Analyzer and Remediator: browser edition</a>
+            <a href="sod-solution.html#sod-desktop">SoD Analyzer and Remediator: desktop edition</a>
+          </div>
+          <div>
+            <a class="group" href="role-design.html">S/4HANA role design</a>
+            <a href="role-design.html#fiori-roles">S/4HANA Fiori business roles</a>
+            <a href="role-design.html#it-roles">Project and IT team roles</a>
+          </div>
+          <div>
+            <a class="group" href="accelerators.html">Free accelerators</a>
+            <a href="accelerators.html#design-docs">Role and authorization design documents</a>
+            <a href="accelerators.html#gui-scripts">SAP GUI scripts for users and roles</a>
+            <a href="accelerators.html#fue-calculator">FUE licence calculator</a>
+          </div>
+        </div>
+        <!-- /products-menu -->
+      </div>
       <a href="contact.html">Contact</a>
     </nav>
   </div>
@@ -29,166 +51,62 @@
   <div class="wrap">
     <h1>Products</h1>
     <p>Prices are in US dollars. Several products are free to download. For the paid ones you pay online and receive the product by email, software with its licence key.</p>
-    <div class="jump">
-      <a href="#software">Software</a>
-      <a href="#roles">Ready-made roles</a>
-      <a href="#documents">Documents &amp; Excel tools</a>
-    </div>
   </div>
 </div>
 
-<section id="software">
+<section class="cats">
   <div class="wrap">
-    <h2>Software</h2>
-    <p class="lead">The SoD Analyzer and Remediator in two editions. Both run on your own computer. Your SAP data stays with you: you load table exports, and nothing is sent to a server. A licence is for one user.</p>
-    <p class="lead"><b>About the system sizes:</b> the user numbers below are for a regular production system with normal role assignments. They do not apply to a system where users hold hundreds of roles that conflict with each other, so that every combination produces a conflict: such a system needs far more memory and reaches the limit with fewer users.</p>
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
-
-      <div class="card feature">
-        <div class="kind">Software · licence per user</div>
-        <h3>AccessCraft SoD Analyzer and Remediator: browser edition <span class="tag">No installation</span><span class="tag">Free demo</span></h3>
-        <div class="callout"><b>No installation.</b>Unzip the folder and open it in Chrome or Edge. No setup program, no administrator rights, no request to your IT department.</div>
-        <p>Segregation-of-duties and critical-access analysis for SAP, with guided remediation.</p>
-        <ul>
-          <li><b>System size:</b> up to 8,000 users in one analysis, for a regular production system with normal role assignments</li>
-          <li>Made for company laptops where you cannot install software</li>
-          <li>Reads standard table exports (AGR_1251, AGR_USERS, USR02 and others)</li>
-          <li>User and role analysis at action and permission level</li>
-          <li><b>Fiori analysis:</b> finds conflicts that come through Fiori apps and OData services, not only through transactions, and names the app and catalog in the report</li>
-          <li><b>Ruleset included, enriched with Fiori:</b> risks cover Fiori apps and services alongside classic transactions; edit it or load your own</li>
-          <li><b>Joule ruleset included:</b> a separate check for SAP Joule (AI agents) on S/4HANA Cloud Private Edition shows who could carry out which Joule capability, through which roles, and who would hold a conflict through Joule</li>
-          <li>What-if simulation, mitigating controls, FUE licence classification of users</li>
-        </ul>
-        <p><b>Remediation, the main value:</b> the analyzer does not stop at a list of conflicts. It shows which roles cause most of them and leads you through the clean-up step by step:</p>
-        <ul>
-          <li>Single roles, then composite roles, then the remaining users</li>
-          <li>For each role, which side of the risk to remove and what that resolves</li>
-          <li>A projection of the result before anything is changed in SAP</li>
-          <li><b>A working Excel at the end:</b> every decision you took, the role changes for PFCG and the user changes for SU01, ready to hand to the team that carries them out</li>
-        </ul>
-        <p><b>Free demo:</b> every screen on an example company of 200 users. In the demo, click "Get a licence" to see your Reference ID, then buy here; the full edition and your key arrive by email.</p>
-        <div class="foot wide">
-          <div class="price">$499<small>one user, one-time</small></div>
-          <a class="btn line" href="https://github.com/accesscraftsolutions/accesscraft-sod-releases/releases" target="_blank" rel="noopener">Download demo</a>
-          <a class="btn primary" data-buy="sod" href="contact.html">Buy licence</a>
+    <div class="cat-grid">
+      <div class="cat">
+        <div class="cat-head">
+          <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 4 6 9v10c0 8.5 6 14.5 14 17 8-2.5 14-8.5 14-17V9z"/><path d="m13.5 20 4.5 4.5 8.5-9"/></svg>
+          <div><div class="kind">Software · licence per user</div><h2>SoD solution</h2></div>
+        </div>
+        <div class="cat-body">
+          <p>Find segregation-of-duties conflicts, Fiori access included, and remove them step by step. Your SAP data stays on your computer.</p>
+          <ul class="cat-list">
+            <li><a href="sod-solution.html#sod-browser"><span>SoD Analyzer and Remediator: browser edition</span><b>$499</b></a></li>
+            <li><a href="sod-solution.html#sod-desktop"><span>SoD Analyzer and Remediator: desktop edition</span><b>$499</b></a></li>
+          </ul>
+          <a class="btn primary" href="sod-solution.html">See the SoD solution <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
-
-      <div class="card">
-        <div class="kind">Software · licence per user</div>
-        <h3>AccessCraft SoD Analyzer and Remediator: desktop edition</h3>
-        <p>The same analysis as a Windows program, for the largest systems and for a direct connection to SAP.</p>
-        <ul>
-          <li><b>System size:</b> 25,000 users and more in one analysis, for a regular production system with normal role assignments</li>
-          <li>Installed on Windows (installer or portable program)</li>
-          <li>Everything in the browser edition</li>
-          <li>Reads the tables straight from SAP over a connection, as well as from files</li>
-          <li>Sign-in with users and roles, for a team sharing one computer</li>
-        </ul>
-        <p><b>How it is delivered:</b> after payment you receive the installer by email. The program shows its Machine ID; you enter it on the page linked in that email and your key is sent at once.</p>
-        <div class="foot wide">
-          <div class="price">$499<small>one user, one-time</small></div>
-          <a class="btn line" href="https://github.com/accesscraftsolutions/accesscraft-sod-releases/releases" target="_blank" rel="noopener">Try the browser demo</a>
-          <a class="btn primary" data-buy="sod-desktop" href="contact.html">Buy licence</a>
+      <div class="cat">
+        <div class="cat-head">
+          <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="8" width="30" height="24" rx="1"/><circle cx="15" cy="18" r="4"/><path d="M8.5 28c1-3.5 3.5-5 6.5-5s5.5 1.5 6.5 5"/><path d="M25 16h6M25 21h6M25 26h4"/></svg>
+          <div><div class="kind">Role packages · download</div><h2>S/4HANA role design</h2></div>
+        </div>
+        <div class="cat-body">
+          <p>PFCG role packages for S/4HANA, ready to upload into your system and adjust to the client.</p>
+          <ul class="cat-list">
+            <li><a href="role-design.html#fiori-roles"><span>S/4HANA Fiori business roles</span><b>$199</b></a></li>
+            <li><a href="role-design.html#it-roles"><span>Project and IT team roles</span><b class="free">Free</b></a></li>
+          </ul>
+          <a class="btn primary" href="role-design.html">See the role packages <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
-
+      <div class="cat">
+        <div class="cat-head">
+          <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M22 4 9 23h10l-2 13 14-20H21z"/></svg>
+          <div><div class="kind">Documents and Excel · download</div><h2>Free accelerators</h2></div>
+        </div>
+        <div class="cat-body">
+          <p>Editable documents and Excel tools for the paperwork and the repetitive tasks of a security project.</p>
+          <ul class="cat-list">
+            <li><a href="accelerators.html#design-docs"><span>Role and authorization design documents</span><b class="free">Free</b></a></li>
+            <li><a href="accelerators.html#gui-scripts"><span>SAP GUI scripts for users and roles</span><b class="free">Free</b></a></li>
+            <li><a href="accelerators.html#fue-calculator"><span>FUE licence calculator</span><b class="free">Free</b></a></li>
+          </ul>
+          <a class="btn primary" href="accelerators.html">See the free accelerators <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="cat-demo">
+      <p><b>Not sure yet?</b> Try the SoD Analyzer and Remediator on an example company: free, in Chrome or Edge, nothing to install.</p>
+      <a class="btn line" href="https://github.com/accesscraftsolutions/accesscraft-sod-releases/releases" target="_blank" rel="noopener">Download the free demo</a>
     </div>
   </div>
 </section>
-
-<section id="roles">
-  <div class="wrap">
-    <h2>Ready-made roles</h2>
-    <p class="lead">PFCG role packages you upload into your system and adjust to the client. You receive the role files as a download.</p>
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
-
-      <div class="card">
-        <div class="kind">Role package · download</div>
-        <h3>S/4HANA Fiori business roles</h3>
-        <p>Business end-user roles mapped to the business process master list, designed to avoid SoD conflicts inside a role and aligned to FUE licence categories.</p>
-        <ul>
-          <li><b>1,600 single roles for 159 business roles</b> across 13 lines of business: Finance, Manufacturing, Procurement, Sales, Supply Chain and more</li>
-          <li>Role mapping workbook: every role with its Fiori apps, transactions, catalog, business role and scope item</li>
-          <li>Role design template for your workshops: job function inventory, org structure, functional inputs, Fiori app discovery, derived role mapping</li>
-          <li>Upload file for PFCG, transport files for the Fiori catalogs, import and OData activation guides</li>
-        </ul>
-        <p><b>See what we deliver:</b> the role design template from this package is <a data-free="design-template" href="contact.html">free to download</a>.</p>
-        <div class="foot">
-          <div class="price">$199</div>
-          <button class="btn line" type="button" data-video="1108738224" data-title="S/4HANA Fiori business roles: a short look inside">Watch video</button>
-          <a class="btn primary" data-buy="fiori-roles" href="contact.html">Buy</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="kind">Role package · download</div>
-        <h3>Project and IT team roles</h3>
-        <p>Roles for the project and support teams in development, quality and production systems.</p>
-        <ul>
-          <li>Separate role sets per system type</li>
-          <li>Upload-ready role files</li>
-        </ul>
-        <div class="foot free">
-          <button class="btn line" type="button" data-video="1108726846" data-title="Project and IT team roles: a short look inside">Watch video</button>
-          <a class="btn primary" data-free="it-roles" href="contact.html">Download free</a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="documents">
-  <div class="wrap">
-    <h2>Documents and Excel tools</h2>
-    <p class="lead">Editable files for the paperwork and the repetitive tasks of a security project. All free to download.</p>
-    <div class="grid">
-
-      <div class="card">
-        <div class="kind">Documents · editable</div>
-        <h3>Role and authorization design documents</h3>
-        <p>Design documents for role concept, user management and SoD governance, ready to adapt to your client.</p>
-        <div class="foot free">
-          <button class="btn line" type="button" data-video="1108714642" data-title="Role and authorization design documents: a short look inside">Watch video</button>
-          <a class="btn primary" data-free="docs" href="contact.html">Download free</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="kind">Excel · macros</div>
-        <h3>SAP GUI scripts for users and roles</h3>
-        <p>Macro-enabled workbooks that carry out mass user and role changes through SAP GUI scripting.</p>
-        <div class="foot free">
-          <a class="btn primary" data-free="gui-scripts" href="contact.html">Download free</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="kind">Excel</div>
-        <h3>FUE licence calculator</h3>
-        <p>Works out the FUE licence category of roles and users from their authorizations.</p>
-        <div class="foot free">
-          <button class="btn line" type="button" data-video="1108830108" data-title="FUE licence calculator: a short look inside">Watch video</button>
-          <a class="btn primary" data-free="fue" href="contact.html">Download free</a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<div class="band">
-  <div class="wrap">
-    <h2>How the SoD Analyzer and Remediator licence works</h2>
-    <div class="steps">
-      <div><b>Download the free demo</b><span>Open it in Chrome or Edge. It shows every screen on an example company.</span></div>
-      <div><b>Buy a licence</b><span>Browser or desktop edition. One licence is for one user on one computer.</span></div>
-      <div><b>Receive the full edition and your key</b><span>Both arrive by email after payment.</span></div>
-      <div><b>Load your own SAP data</b><span>Paste the key once, then upload your table exports.</span></div>
-    </div>
-  </div>
-</div>
 
 <footer>
   <div class="wrap">

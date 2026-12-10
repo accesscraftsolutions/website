@@ -19,7 +19,29 @@
     <a class="brand" href="index.html"><img src="img/logo.png" alt="AccessCraft Solutions" width="90" height="90"></a>
     <nav>
       <a href="index.html">About us</a>
-      <a href="products.html">Products</a>
+      <div class="menu">
+        <a href="products.html" aria-haspopup="true" aria-expanded="false">Products <span class="caret" aria-hidden="true">&#9662;</span></a>
+        <!-- products-menu -->
+        <div class="drop">
+          <div>
+            <a class="group" href="sod-solution.html">SoD solution</a>
+            <a href="sod-solution.html#sod-browser">SoD Analyzer and Remediator: browser edition</a>
+            <a href="sod-solution.html#sod-desktop">SoD Analyzer and Remediator: desktop edition</a>
+          </div>
+          <div>
+            <a class="group" href="role-design.html">S/4HANA role design</a>
+            <a href="role-design.html#fiori-roles">S/4HANA Fiori business roles</a>
+            <a href="role-design.html#it-roles">Project and IT team roles</a>
+          </div>
+          <div>
+            <a class="group" href="accelerators.html">Free accelerators</a>
+            <a href="accelerators.html#design-docs">Role and authorization design documents</a>
+            <a href="accelerators.html#gui-scripts">SAP GUI scripts for users and roles</a>
+            <a href="accelerators.html#fue-calculator">FUE licence calculator</a>
+          </div>
+        </div>
+        <!-- /products-menu -->
+      </div>
       <a href="contact.html">Contact</a>
     </nav>
   </div>
@@ -260,6 +282,8 @@
     <p>© 2026, AccessCraft Solutions</p>
   </div>
 </footer>
+
+<script src="site.js" defer></script>
 
 </body>
 </html>
